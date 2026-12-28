@@ -11,5 +11,15 @@
   </head>
   <body>
     <div id="root"></div>
+    <dialog id="apoio-pix" aria-labelledby="apoio-titulo" style="width:min(32rem,90vw);max-height:90vh;box-sizing:border-box;overflow:auto;border:1px solid #b59a64;border-radius:12px;padding:1.5rem;background:#172821;color:#f4efe3">
+      <h2 id="apoio-titulo">Apoie o LOTRO Comunidade</h2>
+      <p>Se jogar em português faz diferença para você, seu Pix pode ajudar a manter este trabalho. A contribuição ajuda a pagar a hospedagem e as ferramentas de IA, além de apoiar o tempo dedicado a revisar os textos, testar o instalador e atender os jogadores.</p>
+      <p>O download é gratuito, com ou sem doação. Obrigado por fazer parte da comunidade!</p>
+      <p>Chave Pix (telefone): <strong id="chave-pix">87988271297</strong></p>
+      <button type="button" id="copiar-pix">Copiar chave Pix</button>
+      <p role="status" id="retorno-pix"></p>
+      <form method="dialog"><button autofocus>Continuar para os downloads</button></form>
+    </dialog>
+    <script type="module" src="./assets/apoio-pix.js"></script>
   </body>
 </html>
